@@ -1,0 +1,57 @@
+
+		
+
+	
+
+	
+
+		<!--Formulaire de saisie HTML -->
+	<form>
+	    Montant (saisie d'un nombre entier svp) :
+	    <input
+	          type='text'
+		  id='nombre'
+	    />
+	    <input
+		 type='button'
+		 onclick="estNumerique(document.getElementById('nombre'),
+		 value='Validation saisie'
+	    />
+	</form>
+
+	
+
+	<!-- Formulaire de saisie HTML -->
+	form name="liste_sport">
+	   Sport préféré :<br />
+	   <input
+	       type="radio"
+	       name="sports"
+	       value="golf">
+	       golf
+	   </input><br />
+	   <input
+	       type="radio"
+	       name="sports"
+	       value="football">
+	       Football	     
+	   </input><br />
+	   <input
+	       type="radio"
+	       name="sports"
+	       value="natation">
+	       Natation
+	   </input><br />
+	   <input
+	     type="radio"
+	       name="sports"
+	       value="tennis">
+	       tennis
+	   </input><br />
+	   <input
+	       type='button'
+	       onclick='selectionnerSport
+	       ('Veuillez sélectionner votre sport préféré')"
+	       value='validation saisie'
+	   />
+	</form>
